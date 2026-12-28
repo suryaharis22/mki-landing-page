@@ -1,0 +1,19 @@
+import { company } from "@/data/site";
+import { seo } from "@/data/seo";
+
+export default function manifest() {
+  return {
+    name: company.name,
+    short_name: "MKI",
+    description: seo.description,
+    lang: "id",
+    start_url: "/",
+    display: "browser",
+    background_color: "#ffffff",
+    theme_color: "#0f172a",
+    icons: [
+      { src: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { src: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+  };
+}

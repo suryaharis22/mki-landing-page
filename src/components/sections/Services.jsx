@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ChevronRight, Cloud, Server } from "lucide-react";
+import { ChevronRight, Server } from "lucide-react";
 import Container from "@/components/ui/Container";
 import IconBox from "@/components/ui/IconBox";
 import Reveal from "@/components/ui/Reveal";
@@ -11,31 +11,21 @@ function ServiceCard({ service }) {
 
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-xl">
-      {image && (
-        <div className="relative h-44 overflow-hidden bg-navy">
-          <Image
-            src={image.src}
-            alt={image.alt}
-            fill
-            unoptimized
-            className="object-cover transition duration-500 group-hover:scale-105"
-          />
-          <IconBox icon={Cloud} className="absolute bottom-3 left-4" />
-          <span className="absolute right-4 bottom-4 rounded-lg border border-white/20 bg-navy/90 px-2.5 py-1 text-[11px] font-semibold text-white">
-            {image.caption}
-          </span>
-        </div>
-      )}
+      <div className="relative aspect-[40/19] overflow-hidden bg-navy">
+        <Image
+          src={image.src}
+          alt={image.alt}
+          fill
+          unoptimized
+          className="object-cover transition duration-500 group-hover:scale-105"
+        />
+        <IconBox icon={icon} className="absolute bottom-3 left-4" />
+        <span className="absolute right-4 bottom-4 rounded-lg border border-white/20 bg-navy/90 px-2.5 py-1 text-[11px] font-semibold text-white">
+          {image.caption}
+        </span>
+      </div>
 
       <div className="flex grow flex-col p-7">
-        {icon && (
-          <IconBox
-            icon={icon}
-            variant="soft"
-            size="xl"
-            className="mb-6 group-hover:bg-brand group-hover:text-white"
-          />
-        )}
         <h3 className="text-xl font-bold text-navy transition-colors group-hover:text-brand">
           {title}
         </h3>

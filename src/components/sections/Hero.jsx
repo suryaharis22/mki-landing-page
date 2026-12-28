@@ -30,7 +30,7 @@ function PartnershipCard() {
             <div className="flex items-center gap-3">
               <IconBox icon={item.icon} variant="dark" size="sm" />
               <div>
-                <h3 className="text-sm font-semibold text-white">{item.title}</h3>
+                <p className="text-sm font-semibold text-white">{item.title}</p>
                 <p className="text-xs text-slate-400">{item.description}</p>
               </div>
             </div>
@@ -56,7 +56,7 @@ export default function Hero() {
 
       <Container>
         <div className="grid items-center gap-12 lg:grid-cols-12">
-          <Reveal className="lg:col-span-7">
+          <div className="lg:col-span-7">
             <p className="inline-flex items-center gap-2.5 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-[11px] font-semibold tracking-wide text-red-200 uppercase sm:text-sm">
               <span className="size-2.5 shrink-0 animate-dot rounded-full bg-brand" aria-hidden="true" />
               {company.partnerStatus}
@@ -85,27 +85,27 @@ export default function Hero() {
                 Lihat Layanan
               </Button>
             </div>
-          </Reveal>
+          </div>
 
-          <Reveal delay={120} className="lg:col-span-5">
+          <div className="lg:col-span-5">
             <PartnershipCard />
-          </Reveal>
+          </div>
         </div>
 
-        <dl className="mt-14 grid grid-cols-2 gap-4 sm:gap-6 lg:mt-20 lg:grid-cols-4">
+        <ul className="mt-14 grid grid-cols-2 gap-4 sm:gap-6 lg:mt-20 lg:grid-cols-4">
           {stats.map((stat, index) => (
-            <Reveal key={stat.label} delay={index * 80}>
-              <div className="flex h-full flex-col-reverse justify-end rounded-2xl border border-white/10 bg-brand px-3 py-6 text-center shadow-lg shadow-black/20 transition duration-300 hover:-translate-y-1 hover:bg-brand-dark">
-                <dt className="mt-1 text-xs font-medium tracking-wide text-red-50 uppercase sm:text-sm">
-                  {stat.label}
-                </dt>
-                <dd className="text-2xl font-extrabold tracking-tight text-white sm:text-4xl">
+            <Reveal as="li" key={stat.label} delay={index * 80}>
+              <div className="h-full rounded-2xl border border-white/10 bg-brand px-3 py-6 text-center shadow-lg shadow-black/20 transition duration-300 hover:-translate-y-1 hover:bg-brand-dark">
+                <p className="text-2xl font-extrabold tracking-tight text-white sm:text-4xl">
                   {stat.value}
-                </dd>
+                </p>
+                <p className="mt-1 text-xs font-medium tracking-wide text-red-50 uppercase sm:text-sm">
+                  {stat.label}
+                </p>
               </div>
             </Reveal>
           ))}
-        </dl>
+        </ul>
       </Container>
     </section>
   );

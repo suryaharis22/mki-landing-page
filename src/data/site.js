@@ -3,6 +3,7 @@ import {
   BadgeCheck,
   Building,
   Clock,
+  Cloud,
   Cpu,
   Factory,
   Globe,
@@ -120,6 +121,11 @@ export const services = [
     description:
       "Layanan internet dedicated dengan bandwidth simetris, uptime tinggi, dan SLA terjamin untuk operasional bisnis non-stop.",
     note: "1:1 Bandwidth Simetris",
+    image: {
+      src: "/images/internet-dedicated.svg",
+      alt: "Ilustrasi koneksi dua arah berkapasitas sama antara gedung kantor dan internet",
+      caption: "SLA Terjamin",
+    },
   },
   {
     icon: Network,
@@ -127,6 +133,11 @@ export const services = [
     description:
       "Solusi jaringan privat multi-titik yang menghubungkan kantor pusat, cabang, dan remote site secara aman dan efisien.",
     note: "Private Multi-Site",
+    image: {
+      src: "/images/mpls-vpn.svg",
+      alt: "Ilustrasi kantor pusat terhubung ke empat cabang lewat jaringan privat",
+      caption: "Multi-Cabang",
+    },
   },
   {
     icon: Radio,
@@ -134,6 +145,11 @@ export const services = [
     description:
       "Solusi konektivitas untuk perangkat IoT skala enterprise, mendukung monitoring, tracking, dan otomasi proses bisnis.",
     note: "M2M & Smart Telemetry",
+    image: {
+      src: "/images/iot-connectivity.svg",
+      alt: "Ilustrasi chip IoT terhubung ke pabrik, kendaraan, meteran, dan sensor suhu",
+      caption: "Otomasi Proses Bisnis",
+    },
   },
   {
     icon: Smartphone,
@@ -141,8 +157,14 @@ export const services = [
     description:
       "Solusi SIM Card korporat, Fleet Management, dan MDM untuk mendukung mobilitas dan efisiensi tim di lapangan.",
     note: "Corporate SIM, Fleet & MDM",
+    image: {
+      src: "/images/mobile-enterprise.svg",
+      alt: "Ilustrasi SIM card, pelacakan rute di ponsel, dan pengelolaan perangkat",
+      caption: "Fleet Management",
+    },
   },
   {
+    icon: Cloud,
     title: "Cloud & Hosting",
     description:
       "Layanan cloud infrastructure, colocation, dan managed hosting berbasis data center Telkomsel berstandar tier tinggi.",
@@ -159,6 +181,11 @@ export const services = [
     description:
       "Layanan pengelolaan jaringan end-to-end dengan monitoring 24/7 oleh tim teknisi berpengalaman dan bersertifikat.",
     note: "Monitoring Proaktif 24/7",
+    image: {
+      src: "/images/managed-noc.svg",
+      alt: "Ilustrasi teknisi memantau jaringan di ruang NOC",
+      caption: "Teknisi Bersertifikat",
+    },
   },
 ];
 
